@@ -1,6 +1,6 @@
 {
   "name": "dsh-profile-vault",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "DSH 个人信息库：以姓名为索引保存人物资料，读取先经本会话授权；支持农历生日、多值条目逐条改，敏感信息默认掩码。",
   "type": "module",
   "license": "MIT",
